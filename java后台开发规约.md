@@ -28,8 +28,10 @@
 正例：CacheServiceImpl 实现 CacheService 接口。
 
 11. 各层命名规约：
-A) Service/DAO 层方法命名规约
-     1） 获取单个对象的方法用 get 做前缀。
+          A) Service/DAO 层方法命名规约
+
+               1） 获取单个对象的方法用 get 做前缀。
+
                2） 获取多个对象的方法用 list 做前缀。
 
                3） 获取统计值的方法用 count 做前缀。
